@@ -1,4 +1,4 @@
-<a href="https://renaissance5711.github.io/"><img align="right" width="36%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/study.svg" alt="打开丁文毅的书房"></a>
+<a href="https://renaissance5711.github.io/"><img align="right" width="36%" src="https://renaissance5711.github.io/img/study.svg" alt="打开丁文毅的书房"></a>
 
 # 丁文毅 · Wenyi Ding
 
@@ -20,13 +20,13 @@
 
 ### 实习手记
 
-<a href="https://renaissance5711.github.io/#work"><img width="48%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/field4.jpg" alt="清华大学校园">　<img width="48%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/field5.jpg" alt="园区巡检机器狗"></a>
+<a href="https://renaissance5711.github.io/#work"><img width="48%" src="https://renaissance5711.github.io/img/field4.jpg" alt="清华大学校园">　<img width="48%" src="https://renaissance5711.github.io/img/field5.jpg" alt="园区巡检机器狗"></a>
 
 - **清华大学技术创新研究中心** · 从专利检索到欧洲企业对华投资研究
 - **平安产险上海分公司** · 从竞品条款比对到巡检机器人第三者责任险
 
 ### 小红书 · AI开小差
 
-<a href="https://renaissance5711.github.io/#notes"><img width="31%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/note1.jpg" alt="AI 集体婚礼">　<img width="31%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/note2.jpg" alt="脑扫描重建电影">　<img width="31%" src="https://raw.githubusercontent.com/Renaissance5711/Renaissance5711.github.io/main/img/note3.jpg" alt="谁能慢慢长大"></a>
+<a href="https://renaissance5711.github.io/#notes"><img width="31%" src="https://renaissance5711.github.io/img/note1.jpg" alt="AI 集体婚礼">　<img width="31%" src="https://renaissance5711.github.io/img/note2.jpg" alt="脑扫描重建电影">　<img width="31%" src="https://renaissance5711.github.io/img/note3.jpg" alt="谁能慢慢长大"></a>
 
 [阅读图文封面与创作手记 ↗](https://renaissance5711.github.io/#notes)
