@@ -1,4 +1,4 @@
-<a href="https://renaissance5711.github.io/"><img align="right" width="36%" src="https://renaissance5711.github.io/img/study.svg" alt="打开丁文毅的书房"></a>
+<a href="https://renaissance5711.github.io/"><img align="right" width="36%" src="study-3d.png" alt="打开丁文毅的 3D 书房"></a>
 
 # 丁文毅 · Wenyi Ding
 
@@ -6,7 +6,7 @@
 
 在对外经济贸易大学读金融硕士。研究过欧洲企业在华投资，参与过机器狗责任险开发。现在把企业调研、竞品对比和财报分析写成可以复用的工具。
 
-[进入我的书房 ↗](https://renaissance5711.github.io/)　[项目](https://renaissance5711.github.io/#lab)　[论文](https://renaissance5711.github.io/#papers)
+[进入我的 3D 书房 ↗](https://renaissance5711.github.io/)　[项目](https://renaissance5711.github.io/#lab)　[论文](https://renaissance5711.github.io/#papers)
 
 <br clear="all">
 
@@ -20,7 +20,7 @@
 
 ### 实习手记
 
-<a href="https://renaissance5711.github.io/#work"><img width="48%" src="https://renaissance5711.github.io/img/field4.jpg" alt="清华大学校园">　<img width="48%" src="https://renaissance5711.github.io/img/field5.jpg" alt="园区巡检机器狗"></a>
+<a href="https://renaissance5711.github.io/#work"><img width="48%" src="https://renaissance5711.github.io/img/center.jpg" alt="清华大学技术创新研究中心官网配图">　<img width="48%" src="https://renaissance5711.github.io/img/field5.jpg" alt="园区巡检机器狗"></a>
 
 - **清华大学技术创新研究中心** · 2026.01 — 2026.05 · 从专利检索到欧洲企业对华投资研究
 - **平安产险上海分公司** · 从竞品条款比对到巡检机器人第三者责任险
