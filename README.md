@@ -22,7 +22,7 @@
 
 <a href="https://renaissance5711.github.io/#work"><img width="48%" src="https://renaissance5711.github.io/img/field4.jpg" alt="清华大学校园">　<img width="48%" src="https://renaissance5711.github.io/img/field5.jpg" alt="园区巡检机器狗"></a>
 
-- **清华大学技术创新研究中心** · 从专利检索到欧洲企业对华投资研究
+- **清华大学技术创新研究中心** · 2026.01 — 2026.05 · 从专利检索到欧洲企业对华投资研究
 - **平安产险上海分公司** · 从竞品条款比对到巡检机器人第三者责任险
 
 ### 小红书 · AI开小差
